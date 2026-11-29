@@ -10,5 +10,9 @@
     "paste_method": "clipboard",
     "add_trailing_space": true,
     "sounds": true,
-    "initial_prompt": ""
+    "initial_prompt": "",
+    "engine": "parakeet",
+    "live_insert": true,
+    "keep_in_clipboard": true,
+    "history": true
 }
